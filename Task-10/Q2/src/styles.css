@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #17231f;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+.page { min-height: 100vh; }
+.topbar { height: 72px; display: flex; align-items: center; justify-content: space-between; padding: 0 7.5%; border-bottom: 1px solid #e8ece9; background: #fbfcfd; }
+.brand { display: flex; align-items: center; gap: 10px; font-family: Manrope, sans-serif; font-size: 15px; font-weight: 800; letter-spacing: -.5px; }
+.brand-mark { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 9px; color: white; background: #256d55; font-size: 13px; }
+.brand-divider { color: #c1cac6; }
+.topbar-note, .eyebrow, .card-topline, .custom-increment label, .card-bottom, footer { font-family: "DM Mono", monospace; font-size: 10px; letter-spacing: 1px; }
+.topbar-note { color: #82908a; }
+.content { max-width: 760px; margin: 0 auto; padding: 86px 26px 52px; }
+.eyebrow { margin: 0 0 21px; color: #368367; font-weight: 500; }
+h1 { margin: 0; font: 700 clamp(42px, 7vw, 65px)/1.08 Manrope, sans-serif; letter-spacing: -3.5px; }
+.intro { max-width: 550px; margin: 22px 0 39px; color: #6a7771; font-size: 16px; line-height: 1.8; }
+.counter-card { overflow: hidden; border: 1px solid #e3e9e5; border-radius: 16px; background: #fff; box-shadow: 0 18px 50px #18352b0b; }
+.card-topline { min-height: 54px; display: flex; align-items: center; gap: 9px; padding: 0 24px; color: #82908a; border-bottom: 1px solid #edf0ee; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: #39a174; box-shadow: 0 0 0 4px #e8f5ef; }
+.connected-badge { margin-left: auto; padding: 6px 9px; border-radius: 5px; color: #26714f; background: #edf8f1; font-size: 9px; }
+.counter-display { padding: 26px 20px 15px; text-align: center; font: 700 clamp(70px, 12vw, 104px)/1 Manrope, sans-serif; letter-spacing: -7px; font-variant-numeric: tabular-nums; }
+.counter-actions { display: flex; justify-content: center; gap: 12px; padding: 2px 20px 30px; }
+.step-button { width: 54px; height: 48px; border: 1px solid #e1e8e3; border-radius: 10px; color: #315746; background: #fff; font-size: 25px; transition: transform .15s, background .15s; }
+.step-button:hover { transform: translateY(-2px); background: #f4f8f5; }
+.step-button--primary { color: #fff; border-color: #256d55; background: #256d55; }
+.step-button--primary:hover { background: #1d5b46; }
+.custom-increment { padding: 20px 24px 23px; border-top: 1px solid #edf0ee; }
+.custom-increment label { display: block; margin-bottom: 12px; color: #7d8983; font-size: 9px; text-transform: uppercase; }
+.input-row { display: flex; gap: 10px; }
+.input-row input { width: 90px; min-height: 42px; padding: 0 12px; border: 1px solid #dfe7e2; border-radius: 8px; color: #17231f; background: #fff; }
+.input-row input:focus { outline: 3px solid #d9eee4; border-color: #59a782; }
+.input-row button { min-height: 42px; padding: 0 17px; border: 0; border-radius: 8px; color: white; background: #256d55; font-size: 12px; font-weight: 700; }
+.input-row button:hover { background: #1d5b46; }
+.input-row button span { margin-left: 8px; }
+.card-bottom { min-height: 59px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 24px; border-top: 1px solid #edf0ee; color: #89948e; font-size: 9px; letter-spacing: 0; }
+.card-bottom code { margin-left: 3px; padding: 4px 5px; border-radius: 4px; color: #3a6956; background: #f1f6f3; font: 9px "DM Mono", monospace; }
+.reset-button { flex: 0 0 auto; padding: 7px 10px; border: 1px solid #e3e9e5; border-radius: 6px; color: #5e6b65; background: white; font: 10px "DM Sans", sans-serif; }
+.reset-button:hover { color: #a34a4a; border-color: #f0d7d7; background: #fff8f8; }
+footer { margin-top: 52px; color: #9aa49f; }
+footer span { padding: 0 7px; color: #bdc5c1; }
+@media (max-width: 600px) {
+  .topbar { padding: 0 20px; }
+  .topbar-note { font-size: 8px; }
+  .content { padding: 68px 20px 40px; }
+  h1 { letter-spacing: -2.5px; }
+  .card-bottom { align-items: flex-start; flex-direction: column; }
+}

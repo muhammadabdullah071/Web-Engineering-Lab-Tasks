@@ -1,0 +1,44 @@
+[
+  {
+    "id": 101,
+    "name": "Studio Headphones",
+    "category": "Audio",
+    "price": 89,
+    "inStock": true
+  },
+  {
+    "id": 102,
+    "name": "Wireless Speaker",
+    "category": "Audio",
+    "price": 64,
+    "inStock": true
+  },
+  {
+    "id": 103,
+    "name": "Desk Lamp",
+    "category": "Workspace",
+    "price": 42,
+    "inStock": false
+  },
+  {
+    "id": 104,
+    "name": "Everyday Backpack",
+    "category": "Accessories",
+    "price": 76,
+    "inStock": true
+  },
+  {
+    "id": 105,
+    "name": "Mechanical Keyboard",
+    "category": "Workspace",
+    "price": 112,
+    "inStock": true
+  },
+  {
+    "id": 106,
+    "name": "Travel Bottle",
+    "category": "Accessories",
+    "price": 28,
+    "inStock": false
+  }
+]

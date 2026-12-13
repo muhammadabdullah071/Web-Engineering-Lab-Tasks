@@ -19,11 +19,15 @@ Web-Engineering-Lab-Tasks/
 |-- Task-6/
 |-- Task-7/
 |-- Task-8/
-`-- Task-9/
+|-- Task-9/
+`-- Task-10/
 ```
 
 Each task has its own folder. Where a task has multiple questions, solutions
 are grouped into folders such as `Q1`, `Q2`, and `Q3`.
+
+Task 10 contains standalone Redux Toolkit examples for store setup, a counter
+slice, and fetching a static product catalog with `createAsyncThunk`.
 
 ## Getting Started
 

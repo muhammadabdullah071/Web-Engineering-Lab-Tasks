@@ -11,15 +11,15 @@ task easy to explore and each solution easy to follow.
 
 ```text
 Web-Engineering-Lab-Tasks/
-|-- Task-1/
-|-- Task-2/
-|-- Task-3/
-|-- Task-4/
-|-- Task-5/
-|-- Task-6/
-|-- Task-7/
-|-- Task-8/
-|-- Task-9/
+|-- Task-01/
+|-- Task-02/
+|-- Task-03/
+|-- Task-04/
+|-- Task-05/
+|-- Task-06/
+|-- Task-07/
+|-- Task-08/
+|-- Task-09/
 `-- Task-10/
 ```
 

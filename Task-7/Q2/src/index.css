@@ -1,0 +1,86 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17233d;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+
+  --page: #f3f6fb;
+  --surface: #ffffff;
+  --ink: #17233d;
+  --muted: #748097;
+  --line: #e5eaf2;
+  --accent: #536dfe;
+  --accent-hover: #4258df;
+  --accent-soft: #eef0ff;
+  --focus: #95a4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(100% - 40px, 900px);
+  margin: 0 auto;
+  padding: clamp(48px, 10vh, 96px) 0 32px;
+  text-align: center;
+}
+
+.page-header {
+  margin: 0 auto 38px;
+}
+
+.page-header .eyebrow {
+  color: var(--accent);
+}
+
+.page-header h1 {
+  margin: 10px 0 12px;
+  color: var(--ink);
+  font-size: clamp(32px, 6vw, 48px);
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+}
+
+.page-description {
+  max-width: 480px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.page-footer {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 520px) {
+  .app-shell {
+    width: min(100% - 28px, 900px);
+    padding-top: 48px;
+  }
+}

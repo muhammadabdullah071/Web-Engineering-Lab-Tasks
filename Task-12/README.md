@@ -39,6 +39,14 @@ Vitest runs the React Testing Library suite in jsdom. Tests cover product names 
 
 ## Deployment report
 
-Live deployment URL: **Not deployed yet** (requires an authorized GitHub/Vercel account).
+Live deployment URL: https://web-engineering-lab-tasks.vercel.app/
 
-Screenshots: capture the deployed storefront, login, cart, and order confirmation after deployment. No live URL or screenshots are claimed until the app has actually been deployed and checked in a browser.
+Browser verification completed on 2026-12-16:
+
+- The live storefront loads and shows all six products with names and prices.
+- A direct visit to `/cart` redirects to `/login` when signed out.
+- Adding a product, signing in with the mock demo form, and returning to the cart works.
+- Checkout creates a confirmed mock order and empties the cart.
+- The deployed storefront and successful order confirmation screenshots are attached to the task completion response.
+
+Authentication and payment remain mock-only; no real user credentials or payments are processed.

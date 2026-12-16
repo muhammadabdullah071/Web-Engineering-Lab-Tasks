@@ -1,0 +1,10 @@
+[
+  { "id": 101, "name": "Studio headphones", "category": "Electronics", "price": 129, "description": "Quiet focus, beautifully tuned.", "icon": "🎧", "tone": "lavender" },
+  { "id": 102, "name": "Everyday tote", "category": "Accessories", "price": 38, "description": "Room for all the little things.", "icon": "👜", "tone": "peach" },
+  { "id": 103, "name": "Linen overshirt", "category": "Clothing", "price": 84, "description": "An easy layer for slow mornings.", "icon": "👕", "tone": "sage" },
+  { "id": 104, "name": "Pocket camera", "category": "Electronics", "price": 219, "description": "Keep the everyday in frame.", "icon": "📷", "tone": "butter" },
+  { "id": 105, "name": "Ribbed beanie", "category": "Clothing", "price": 32, "description": "Soft warmth, no fuss.", "icon": "🧢", "tone": "rose" },
+  { "id": 106, "name": "Ceramic travel mug", "category": "Accessories", "price": 46, "description": "Your favorite cup, on the move.", "icon": "☕", "tone": "sky" },
+  { "id": 107, "name": "Desk speaker", "category": "Electronics", "price": 96, "description": "Small footprint, room-filling sound.", "icon": "🔊", "tone": "peach" },
+  { "id": 108, "name": "Canvas field jacket", "category": "Clothing", "price": 148, "description": "Made for the long way home.", "icon": "🧥", "tone": "sage" }
+]

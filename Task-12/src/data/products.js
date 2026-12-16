@@ -26,7 +26,7 @@ export const products = [
     price: 54,
     description: 'Hand-finished cups made for your daily ritual.',
     image:
-      'https://images.unsplash.com/photo-1514228742587-6b1558fCCA3d?auto=format&fit=crop&w=900&q=85',
+      'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=85',
     tone: 'clay',
   },
   {
